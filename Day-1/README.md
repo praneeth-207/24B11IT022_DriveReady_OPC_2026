@@ -33,7 +33,7 @@ Add `.env` to your `.gitignore` so your key is never committed.
 ## Usage
 
 ```bash
-python Photography_Day1.py
+python Task.py
 ```
 
 ## Example output
@@ -55,7 +55,7 @@ The first line is the assistant's reply to "can i book a wedding shoot for tomor
 
 | File | Description |
 |------|-------------|
-| `Photography_Day1.py` | Day 1 script |
+| `Task.py` | Day 1 script |
 | `.env` | Holds `GROQ_API_KEY` (not committed) |
 | `.gitignore` | Keeps `.env` out of git |
 | `README.md` | This file |
