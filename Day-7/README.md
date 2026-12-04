@@ -105,3 +105,19 @@ Result: one row added to `data/bookings.csv`.
 **B. Owner declines** - same request, answer `no` -> polite message, **no row saved**.
 
 **C. Incomplete message** - `"I want a wedding video"` -> extraction fails or is incomplete -> the bot asks for name, service, date, time and location. (Day 8 improves this with a real conversation.)
+
+---
+
+## 5. Files in this folder (same layout as the reference project)
+
+```
+Day-7/
+├── app.py             <- terminal app          (python app.py)
+├── graph.py           <- state, roles, approval checkpoint, graph wiring
+├── tools.py           <- LLM setup, price list, CSV storage
+├── requirements.txt   <- pip install -r requirements.txt
+├── .gitignore         <- keeps .env, .venv, data/*.csv out of GitHub
+├── Task.py            <- the same program in ONE file (python Task.py)
+└── README.md
+```
+Run **either** `python app.py` (split files) **or** `python Task.py` (single file). They contain the same logic.

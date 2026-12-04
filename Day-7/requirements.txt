@@ -1,0 +1,7 @@
+langchain
+langchain-groq
+langchain-core
+langgraph
+python-dotenv
+pydantic
+groq

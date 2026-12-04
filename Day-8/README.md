@@ -86,3 +86,20 @@ If ChromaDB cannot load its embedding model, `search_studio_faq` automatically f
 5. **Declined booking:** same request, `no` -> decline message, nothing saved.
 6. **Owner caption:** `"Owner: write an Instagram caption for our new drone wedding films"` -> supervisor -> marketing -> draft for review.
 7. **Audit trail:** open `team.log` and check each `supervisor ->` line and its reason.
+
+---
+
+## 5. Files in this folder (same layout as the reference project)
+
+```
+Day-8/
+├── app.py             <- terminal runner + logging   (python app.py)
+├── team.py            <- TeamState, supervisor, graph wiring
+├── agents.py          <- reception, marketing, owner_approval, operations, decline
+├── tools.py           <- LLM, studio data, ChromaDB FAQ, CSV storage, tools
+├── requirements.txt   <- pip install -r requirements.txt
+├── .gitignore         <- .env, .venv, data/*.csv, data/chroma/, team.log
+├── Task.py            <- the same program in ONE file (python Task.py)
+└── README.md
+```
+Run **either** `python app.py` (split files) **or** `python Task.py` (single file). They contain the same logic.
